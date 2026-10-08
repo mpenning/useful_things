@@ -6,6 +6,7 @@
   - [vulture][vulture]: Find dead python code
   - [pylama][pylama]: Useful python code-audit tool
   - [ty][ty]: A Python type checker in rust
+  - [pyrefly][pyrefly]: Another Python type checker in rust
   - [uv][uv]: A rust replacement for `pip`
   - [pyupgrade][pyupgrade]: Automatically upgrade python syntax to baseline against specific python versions
   - [bandit][bandit]: Find security problems in python code
@@ -579,3 +580,4 @@
   [flocknetworks]: https://flocknetworks.com/
   [r2]: https://github.com/gopakumarce/R2
   [zebra-rs]: https://github.com/zebra-rs/zebra-rs
+  [pyrefly]: https://github.com/facebook/pyrefly
