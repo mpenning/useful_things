@@ -289,6 +289,8 @@
 - [secure_cartography][secure-cartography]: Use CDP / LLDP / SSH to compile accurate network diagrams
 - [influxdb][influxdb]: A time-series database
 - [LibreQoS][libreqos]: A Rust-based QoS tool to manage Quality of Experience.  It improves subscriber experience by reducing latency under load while giving operators a local, topology-aware view of network health, subscriber behavior, queue conditions, and traffic patterns.
+- [tcpdump-analyzer][tcpdump-analyzer]: Examine pcaps and output summary information about the pcap, per TCP socket
+- [rustnet][rustnet]: Examine live traffic for detailed network insights
 
 ### Network Product Implementations
 
@@ -314,7 +316,6 @@
   - [librenms][librenms]: One stop shop for monitoring Cisco / Arista / etc...
   - [vigil][vigil]: Excellent network up / down alerting (speaks icmp, tcp, https, http)
   - [Rust-Ping][rust-ping]: Open source NMS written in Rust
-  - [network-monitor][network-monitor]: Open source NMS written in Rust
   - [nethogs][nethogs]: Detect which linux processes are consuming the most bandwidth
   - [bandwhich][bandwhich]: Detect which linux processes are consuming the most bandwidth (written in Rust)
   - [sniffer][sniffer]: Detect which linux / Windows processes are consuming the most bandwidth (written in Go)
@@ -513,7 +514,6 @@
   [complexipy]: https://github.com/rohaquinlop/complexipy
   [httptap]: https://github.com/ozeranskii/httptap
   [rust-ping]: https://github.com/karthik558/Rust-Ping
-  [network-monitor]: https://github.com/grigio/network-monitor
   [waitress]: https://github.com/Pylons/waitress
   [flask]: https://github.com/pallets/flask
   [victoriametrics]: https://github.com/victoriametrics/VictoriaMetrics
@@ -581,3 +581,5 @@
   [r2]: https://github.com/gopakumarce/R2
   [zebra-rs]: https://github.com/zebra-rs/zebra-rs
   [pyrefly]: https://github.com/facebook/pyrefly
+  [tcpdump-analyzer]: https://github.com/lennart-schulte/tcpdump-analyzer
+  [rustnet]: https://github.com/domcyrus/rustnet/
