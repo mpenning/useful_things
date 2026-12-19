@@ -295,9 +295,11 @@
 ### Network Product Implementations
 
 - [Flock Networks][flocknetworks]: A closed-source IP network router toolkit implemented in Rust
-- [R2][r2]: Open source Rust router forwarding plane
+- [R2][r2]: Open source Rust router forwarding plane; only static routes and not much in the way of a CLI to control it.
 - [zebra-rs][zebra-rs]: Zebra routing protocol suite re-written in Rust; see the [zebra-rs documentation](https://zebra.rs/)
-- [FRrouting][frr]: The FRRouting Protocol Suite; open implementations of BGP, OSPF, EIGRP, PIM, etc... Use `vtysh` to manage the various routing daemons.
+- [FRRouting][frr]: The FRRouting Protocol Suite; open implementations of BGP, OSPF, EIGRP, PIM, etc... Use `vtysh` to manage the various routing daemons.
+- [sonic][sonic]: Complete, open-source Routing OS for white-box network products.
+
 
 ### Network Tools: Diagnostics and Testing
 
@@ -583,3 +585,4 @@
   [pyrefly]: https://github.com/facebook/pyrefly
   [tcpdump-analyzer]: https://github.com/lennart-schulte/tcpdump-analyzer
   [rustnet]: https://github.com/domcyrus/rustnet/
+  [sonic]: https://sonicfoundation.dev/
